@@ -24,9 +24,7 @@ JavaScript (JS).
 - index.html
 - style.css
 - app.js
-- ├── Activos/
-│   ├── amigo-secreto.png
-│   └── play_circle_outline.png
+- Activos: amigo-secreto.png / play_circle_outline.png
 - README.md
 
 ## Cómo ejecutar el proyecto.
@@ -40,15 +38,7 @@ JavaScript (JS).
 - Permitir editar o eliminar amigos de la lista.
 - Agregar persistencia con localStorage.
 - Que el juego se finalice al realizar sorteo. Se limpie la lista.
-
-
-
-
-
-
-
-
-Agregar opción para enviar por correo los resultados.
-Animaciones visuales para el sorteo.
+- Agregar opción para enviar por correo los resultados.
+- Animaciones visuales para el sorteo.
 
 Este proyecto fue una oportunidad para fortalecer mis conocimientos en HTML, CSS y JavaScript, guiado por el programa ONE - Oracle Next Education . 
